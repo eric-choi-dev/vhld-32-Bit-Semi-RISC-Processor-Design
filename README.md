@@ -53,7 +53,7 @@ risc-semi/
 │   └── vhd/
 │       └── tb_riscv_alu.vhd    # Comprehensive ALU testbench
 └── README.md             # Project overview (You are here)
-
+```
 ## ⚙️ How to Run
 
 ### 1️⃣ Simulation (ModelSim)
