@@ -1,13 +1,10 @@
-# 🚀 32-Bit RISC Processor Design & RTL Verification
+# 32-Bit RISC Processor Design & RTL Verification
 
-![VHDL](https://img.shields.io/badge/VHDL-005C84?style=for-the-badge&logo=vhdl&logoColor=white)
-![ModelSim](https://img.shields.io/badge/ModelSim-005571?style=for-the-badge)
-![Xilinx Vivado](https://img.shields.io/badge/Vivado-E31837?style=for-the-badge&logo=amd&logoColor=white)
-![ASIC Design](https://img.shields.io/badge/ASIC_Design-4B0082?style=for-the-badge&logo=microchip&logoColor=white)
+![Language](https://img.shields.io/badge/language-VHDL-blue.svg) ![Tools](https://img.shields.io/badge/tools-ModelSim%20%7C%20Vivado-lightgrey.svg) ![Topic](https://img.shields.io/badge/topic-ASIC%20Design-orange.svg) ![License](https://img.shields.io/badge/license-MIT-green.svg)
 
-## 💡 Overview
+## 🚀 Overview
 
-Designed and developed a custom **32-bit RISC Processor Architecture** from the ground up using **VHDL**. This project encompasses the complete frontend ASIC design flow, including RTL logic design, functional verification with block-level assertions, and rigorous synthesis analysis to meet stringent **Power, Performance, and Area (PPA) targets**.
+Designed and developed a custom **32-bit RISC Processor Architecture** from the ground up using **VHDL**. This project encompasses the complete frontend ASIC design flow, including RTL logic design, functional verification with block-level assertions, and rigorous synthesis analysis to meet stringent **Power, Performance, and Area (PPA)** targets.
 
 The processor is modeled accurately at the Register Transfer Level (RTL), capable of executing a customized instruction set architecture (ISA) smoothly while resolving critical architectural bottlenecks such as pipeline hazards and data forwarding.
 
